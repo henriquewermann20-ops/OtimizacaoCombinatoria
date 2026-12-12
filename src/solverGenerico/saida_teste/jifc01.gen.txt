@@ -1,0 +1,6 @@
+Modelo gerado: C:\Users\fpasi\Documents\Coisas\ufrgs\otimizacao\OtimizacaoCombinatoria-main\OtimizacaoCombinatoria-main\src\solverGenerico\saida_teste\jifc01.lp
+Setores: 500
+Conexoes: 2802
+Variaveis x: 500
+Variaveis z: 5592
+Variaveis d: 500
