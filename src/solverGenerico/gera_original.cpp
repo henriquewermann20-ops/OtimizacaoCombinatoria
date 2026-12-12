@@ -32,7 +32,7 @@ void escrever_termo(ostream& out, long long coef, const string& variavel, bool& 
         else out << " + ";
     }
 
-    
+
     out << llabs(coef) << " " << variavel;
     primeiro = false;
 }
@@ -299,7 +299,6 @@ int main(int argc, char* argv[]) {
 
         saida.close();
 
-        cout << "Modelo gerado: " << nome_saida << "\n";
         cout << "Setores: " << inst.n << "\n";
         cout << "Conexoes: " << inst.m << "\n";
         cout << "Variaveis x: " << inst.n << "\n";
