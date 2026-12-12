@@ -10,7 +10,7 @@ OUT=${2:?}
 TEMPO=${3:-60}; SEMENTES=${4:-10}; PAR=${5:-1}
 shift $(( $# < 5 ? $# : 5 )) || true
 EXTRAS=("$@")
-EXE=${EXE:-./ils_jifc}
+EXE=${EXE:-$(dirname "$0")/ils_jifc}
 mkdir -p "$OUT"
 rodar() { # instancia semente
   local nome; nome=$(basename "$1" .dat)

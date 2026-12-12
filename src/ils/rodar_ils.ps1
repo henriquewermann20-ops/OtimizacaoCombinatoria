@@ -1,7 +1,7 @@
 # Executa o ILS em todas as instancias com varias sementes (Windows PowerShell).
 #
-# Uso (na pasta onde estao ils_jifc.exe e a pasta das instancias):
-#   powershell -ExecutionPolicy Bypass -File .\rodar_ils.ps1 -InstDir jifc -OutDir resultados_ils -Tempo 60 -Sementes 10 -Paralelo 1
+# Uso (pode ser chamado de qualquer pasta; o .exe padrao fica ao lado do script):
+#   powershell -ExecutionPolicy Bypass -File .\rodar_ils.ps1 -InstDir ..\..\instancias -OutDir ..\..\resultados\ils -Tempo 60 -Sementes 10 -Paralelo 1
 # Parametros extras do ILS (opcional), por exemplo:
 #   ... -Extras "--amin 0.01 --amax 0.05 --r 10"
 #
@@ -16,10 +16,11 @@ param(
     [int]$Sementes = 10,
     [int]$Paralelo = 1,
     [string]$Extras = "",
-    [string]$Exe = ".\ils_jifc.exe"
+    [string]$Exe = ""
 )
 
 $ErrorActionPreference = "Stop"
+if (-not $Exe) { $Exe = Join-Path $PSScriptRoot "ils_jifc.exe" }
 
 if (-not (Test-Path $Exe)) { throw "Executavel '$Exe' nao encontrado. Compile: g++ -std=c++17 -O2 -o ils_jifc ils_jifc.cpp" }
 if (-not (Test-Path $InstDir)) { throw "Pasta de instancias '$InstDir' nao encontrada." }
