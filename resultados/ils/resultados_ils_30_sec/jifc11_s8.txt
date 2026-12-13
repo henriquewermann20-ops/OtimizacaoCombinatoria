@@ -2,9 +2,9 @@
 # tempo_limite_s 30
 # amin 0.01 amax 0.05 r 10
 # SI 74736
-# iteracoes 29822
+# iteracoes 15218
 # iteracao_melhor 1640
-# tempo_melhor_s 1.55301
+# tempo_melhor_s 2.75545
 # tempo_total_s 30
 valor 77457
 setores 174
