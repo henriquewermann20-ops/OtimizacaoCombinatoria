@@ -1,7 +1,7 @@
 # Gera o modelo compacto de cada instancia JIFC e o resolve com o SCIP (Windows PowerShell).
 #
 # Uso (pode ser chamado de qualquer pasta; o gerador padrao fica ao lado do script):
-#   powershell -ExecutionPolicy Bypass -File .\rodar_scip.ps1 -InstDir ..\..\instancias -OutDir ..\..\resultados\solver -Tempo 1800 -Paralelo 3 -Memoria 3000
+#   powershell -ExecutionPolicy Bypass -File .\rodar_scip.ps1 -InstDir ..\..\instancias -OutDir ..\..\resultados\solver -Tempo 1800 -Paralelo 1 -Memoria 3000
 #
 # Requer: gera_compacto.exe compilado e o executavel `scip` no PATH.
 # Saidas por instancia, em OutDir: <inst>.lp, <inst>.log (log completo do SCIP, ASCII),
@@ -11,7 +11,7 @@ param(
     [Parameter(Mandatory = $true)][string]$InstDir,
     [Parameter(Mandatory = $true)][string]$OutDir,
     [int]$Tempo = 1800,
-    [int]$Paralelo = 3,
+    [int]$Paralelo = 1,
     [int]$Memoria = 3000,   # limite de memoria do SCIP por instancia, em MB
     [string]$Gerador = ""
 )
